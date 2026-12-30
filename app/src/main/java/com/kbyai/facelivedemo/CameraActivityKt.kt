@@ -40,11 +40,11 @@ class CameraActivityKt : AppCompatActivity() {
         initView = findViewById(R.id.initView)
 
          var ret = FaceSDK.setActivation(
-            "OFuo2R+2/gJW6SPSUOr6QPbFR3Kxyzwqgcn4kTU/ceX0f+MtKo0bZ5W8B4xbZt6+d68fIfoJ4bg9\n" +
-                    "vBnQ/eEr/QF5FQ9RIOJjbA+6va96Z3COa4EKr5HZ4BaJ7kJbSVVeCSyt8lJ7sVYh18LXAjkgBeCB\n" +
-                    "/BdR5sc8GAW7LpF+kEFXPzm08P+RIHQDN3oGKnmLZeGFaCDeFbQ7KKM7LJCD9AdgCNy3Q83owmvL\n" +
-                    "mz/r1laZPTmV7yMvEaVXfz9s+bv8IXu1WhVXltrz9MY3qs7Y7PVmoSRng5sdTqr3VemSjQmbcL6U\n" +
-                    "/J7I+NJBfJjIw0Wk6hrnsMYKWzwI4qUv5J9g/g=="
+            "LOGcwbn4QEKuLuXt6DRCI2Q3IRMC7+3o+nFZXdG3RK5yM3FtEZg3CE71soCFfUDTY3vOjkFR+9Ym\n" +
+                    "GaMIW+4j2CE7Z8JNFl93Eg415skVhDADJP/LSfiOJnYg+qw3ii3i5QgKsVuc4v8dfgKenUA5MEo8\n" +
+                    "SbPCSKnu0wZMd83L3LykNWy6KNRHXTNvjrTGnMpBOUON80eOiwOcwC+mvP2oBzVqT3gVZ+wa748r\n" +
+                    "EIjBurEU34E436+dMaUEr4+SXD9fQ1L1f6dYOlZf621trikx0x9DdlPKtZfc+IhasDcox0zxiRGJ\n" +
+                    "AV+DgEgkMmC5dV4AgNYQnq4KJ7iAJctCS/gD5g=="
         )
 
         if (ret == FaceSDK.SDK_SUCCESS) {
